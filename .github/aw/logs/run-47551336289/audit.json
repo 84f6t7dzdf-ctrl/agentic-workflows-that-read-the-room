@@ -1,0 +1,1295 @@
+{
+  "schema_version": 13,
+  "cache_source": "full",
+  "overview": {
+    "run_id": 47551336289,
+    "workflow_name": "Update Mona's GitHub Info website",
+    "status": "in_progress",
+    "created_at": "2026-12-05T18:02:41Z",
+    "started_at": "2026-12-05T18:02:41Z",
+    "updated_at": "2026-12-05T18:06:25Z",
+    "duration": "3.7m",
+    "event": "workflow_dispatch",
+    "branch": "main",
+    "url": "https://github.com/84f6t7dzdf-ctrl/agentic-workflows-that-read-the-room/actions/runs/47551336289",
+    "logs_path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289"
+  },
+  "comparison": {
+    "baseline_found": false
+  },
+  "task_domain": {
+    "name": "code_fix",
+    "label": "Code Fix",
+    "reason": "The workflow appears oriented toward code changes or pull request review."
+  },
+  "behavior_fingerprint": {
+    "execution_style": "directed",
+    "tool_breadth": "narrow",
+    "actuation_style": "read_only",
+    "resource_profile": "lean",
+    "dispatch_mode": "standalone",
+    "agentic_fraction": 1
+  },
+  "metrics": {
+    "action_minutes": 4,
+    "turns": 1,
+    "error_count": 1,
+    "warning_count": 0
+  },
+  "observability_insights": [
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Directed execution path",
+      "summary": "The run remained relatively linear with 1 turns and 0 tool types.",
+      "evidence": "turns=1 tool_types=0"
+    },
+    {
+      "category": "actuation",
+      "severity": "info",
+      "title": "Read-only posture observed",
+      "summary": "The workflow stayed in an analysis posture and did not emit any GitHub write actions.",
+      "evidence": "created_items=0 safe_items=0"
+    },
+    {
+      "category": "network",
+      "severity": "info",
+      "title": "Network policy aligned",
+      "summary": "The firewall observed 33 request(s) with 0 blocked, for a 0% block rate.",
+      "evidence": "blocked=0 total=33"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Log template patterns mined",
+      "summary": "Analysis identified 2 distinct event templates across 6 pipeline stages from 2 events.",
+      "evidence": "finish=1 plan=1"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Agent stage sequence",
+      "summary": "The observed pipeline stage sequence for this run.",
+      "evidence": "plan finish"
+    }
+  ],
+  "performance_metrics": {
+    "network_requests": 33
+  },
+  "engine_config": {
+    "engine_id": "copilot",
+    "engine_name": "GitHub Copilot CLI",
+    "model": "claude-sonnet-5.5",
+    "requested_model": "auto",
+    "version": "1.0.103",
+    "cli_version": "v1.2.2",
+    "firewall_version": "v0.29.11",
+    "trigger_event": "workflow_dispatch",
+    "repository": "84f6t7dzdf-ctrl/agentic-workflows-that-read-the-room",
+    "dry_run": false
+  },
+  "prompt_analysis": {
+    "prompt_size": 15774,
+    "prompt_file": "aw-prompts/prompt.txt"
+  },
+  "session_analysis": {
+    "wall_time": "3.7m",
+    "turn_count": 1,
+    "avg_turn_duration": "3.7m",
+    "timeout_detected": false
+  },
+  "jobs": [
+    {
+      "name": "activation",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "22.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-05T18:02:47Z",
+          "completed_at": "2026-12-05T18:02:49Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-05T18:02:50Z",
+          "completed_at": "2026-12-05T18:02:54Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-05T18:02:54Z",
+          "completed_at": "2026-12-05T18:02:54Z"
+        },
+        {
+          "name": "Generate agentic run info",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-05T18:02:54Z",
+          "completed_at": "2026-12-05T18:02:55Z"
+        },
+        {
+          "name": "Restore daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-05T18:02:55Z",
+          "completed_at": "2026-12-05T18:02:55Z"
+        },
+        {
+          "name": "Check daily workflow token guardrail",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-05T18:02:55Z",
+          "completed_at": "2026-12-05T18:02:55Z"
+        },
+        {
+          "name": "Publish daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-05T18:02:55Z",
+          "completed_at": "2026-12-05T18:02:56Z"
+        },
+        {
+          "name": "Validate COPILOT_GITHUB_TOKEN secret",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-05T18:02:56Z",
+          "completed_at": "2026-12-05T18:02:56Z"
+        },
+        {
+          "name": "Check for OAuth tokens",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-05T18:02:56Z",
+          "completed_at": "2026-12-05T18:02:56Z"
+        },
+        {
+          "name": "Checkout .github and .agents folders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-05T18:02:56Z",
+          "completed_at": "2026-12-05T18:02:58Z"
+        },
+        {
+          "name": "Save agent config folders for base branch restoration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-05T18:02:58Z",
+          "completed_at": "2026-12-05T18:02:58Z"
+        },
+        {
+          "name": "Check workflow lock file",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-05T18:02:58Z",
+          "completed_at": "2026-12-05T18:02:59Z"
+        },
+        {
+          "name": "Check compile-agentic version",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-05T18:02:59Z",
+          "completed_at": "2026-12-05T18:03:00Z"
+        },
+        {
+          "name": "Log runtime features",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-05T18:03:00Z",
+          "completed_at": "2026-12-05T18:03:00Z"
+        },
+        {
+          "name": "Create prompt with built-in context",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-05T18:03:00Z",
+          "completed_at": "2026-12-05T18:03:00Z"
+        },
+        {
+          "name": "Interpolate variables and render templates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-05T18:03:00Z",
+          "completed_at": "2026-12-05T18:03:01Z"
+        },
+        {
+          "name": "Substitute placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-05T18:03:01Z",
+          "completed_at": "2026-12-05T18:03:01Z"
+        },
+        {
+          "name": "Validate prompt placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-05T18:03:01Z",
+          "completed_at": "2026-12-05T18:03:01Z"
+        },
+        {
+          "name": "Print prompt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-05T18:03:01Z",
+          "completed_at": "2026-12-05T18:03:01Z"
+        },
+        {
+          "name": "Inventory installed skills",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-05T18:03:01Z",
+          "completed_at": "2026-12-05T18:03:02Z"
+        },
+        {
+          "name": "Upload info artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-05T18:03:02Z",
+          "completed_at": "2026-12-05T18:03:03Z"
+        },
+        {
+          "name": "Stage prompt files for artifact upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-05T18:03:03Z",
+          "completed_at": "2026-12-05T18:03:03Z"
+        },
+        {
+          "name": "Upload activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-05T18:03:03Z",
+          "completed_at": "2026-12-05T18:03:05Z"
+        },
+        {
+          "name": "Post Checkout .github and .agents folders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45,
+          "started_at": "2026-12-05T18:03:05Z",
+          "completed_at": "2026-12-05T18:03:05Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46,
+          "started_at": "2026-12-05T18:03:05Z",
+          "completed_at": "2026-12-05T18:03:06Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47,
+          "started_at": "2026-12-05T18:03:06Z",
+          "completed_at": "2026-12-05T18:03:06Z"
+        }
+      ]
+    },
+    {
+      "name": "agent",
+      "status": "completed",
+      "conclusion": "failure",
+      "duration": "3.2m",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-05T18:03:10Z",
+          "completed_at": "2026-12-05T18:03:11Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-05T18:03:11Z",
+          "completed_at": "2026-12-05T18:03:16Z"
+        },
+        {
+          "name": "Set runtime paths",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-05T18:03:16Z",
+          "completed_at": "2026-12-05T18:03:16Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-05T18:03:16Z",
+          "completed_at": "2026-12-05T18:03:16Z"
+        },
+        {
+          "name": "Check OTLP telemetry configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-05T18:03:16Z",
+          "completed_at": "2026-12-05T18:03:16Z"
+        },
+        {
+          "name": "Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-05T18:03:16Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Initialize agent execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Create gh-aw temp directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Configure gh CLI for GitHub Enterprise",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Download activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:17Z"
+        },
+        {
+          "name": "Checkout PR branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-05T18:03:17Z",
+          "completed_at": "2026-12-05T18:03:18Z"
+        },
+        {
+          "name": "Install GitHub Copilot CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-05T18:03:18Z",
+          "completed_at": "2026-12-05T18:03:26Z"
+        },
+        {
+          "name": "Install AWF binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-05T18:03:26Z",
+          "completed_at": "2026-12-05T18:03:38Z"
+        },
+        {
+          "name": "Install GitHub Copilot SDK (Node.js)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-05T18:03:38Z",
+          "completed_at": "2026-12-05T18:03:41Z"
+        },
+        {
+          "name": "Determine automatic lockdown mode for GitHub MCP Server",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-05T18:03:41Z",
+          "completed_at": "2026-12-05T18:03:41Z"
+        },
+        {
+          "name": "Restore agent config folders from base branch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-05T18:03:41Z",
+          "completed_at": "2026-12-05T18:03:41Z"
+        },
+        {
+          "name": "Restore inline sub-agents from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-05T18:03:41Z",
+          "completed_at": "2026-12-05T18:03:41Z"
+        },
+        {
+          "name": "Restore inline skills from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-05T18:03:41Z",
+          "completed_at": "2026-12-05T18:03:41Z"
+        },
+        {
+          "name": "Download container images",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-05T18:03:41Z",
+          "completed_at": "2026-12-05T18:03:52Z"
+        },
+        {
+          "name": "Prepare Safe Outputs Directories",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-05T18:03:52Z",
+          "completed_at": "2026-12-05T18:03:52Z"
+        },
+        {
+          "name": "Generate Safe Outputs Config",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-05T18:03:52Z",
+          "completed_at": "2026-12-05T18:03:52Z"
+        },
+        {
+          "name": "Generate Safe Outputs Tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-05T18:03:52Z",
+          "completed_at": "2026-12-05T18:03:52Z"
+        },
+        {
+          "name": "Start MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-05T18:03:52Z",
+          "completed_at": "2026-12-05T18:03:58Z"
+        },
+        {
+          "name": "Mount MCP servers as CLIs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-05T18:03:58Z",
+          "completed_at": "2026-12-05T18:03:58Z"
+        },
+        {
+          "name": "Clean credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-05T18:03:58Z",
+          "completed_at": "2026-12-05T18:03:58Z"
+        },
+        {
+          "name": "Audit pre-agent workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-05T18:03:58Z",
+          "completed_at": "2026-12-05T18:03:58Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent start",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-05T18:03:58Z",
+          "completed_at": "2026-12-05T18:03:58Z"
+        },
+        {
+          "name": "Execute GitHub Copilot CLI",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 29,
+          "started_at": "2026-12-05T18:03:58Z",
+          "completed_at": "2026-12-05T18:06:14Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent end",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30,
+          "started_at": "2026-12-05T18:06:14Z",
+          "completed_at": "2026-12-05T18:06:14Z"
+        },
+        {
+          "name": "Detect agent errors",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-05T18:06:14Z",
+          "completed_at": "2026-12-05T18:06:14Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 32,
+          "started_at": "2026-12-05T18:06:14Z",
+          "completed_at": "2026-12-05T18:06:14Z"
+        },
+        {
+          "name": "Copy Copilot session state files to logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-05T18:06:14Z",
+          "completed_at": "2026-12-05T18:06:14Z"
+        },
+        {
+          "name": "Stop MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-12-05T18:06:14Z",
+          "completed_at": "2026-12-05T18:06:15Z"
+        },
+        {
+          "name": "Redact secrets in logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-12-05T18:06:15Z",
+          "completed_at": "2026-12-05T18:06:16Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-05T18:06:16Z",
+          "completed_at": "2026-12-05T18:06:16Z"
+        },
+        {
+          "name": "Append agent step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-05T18:06:16Z",
+          "completed_at": "2026-12-05T18:06:16Z"
+        },
+        {
+          "name": "Copy Safe Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-05T18:06:16Z",
+          "completed_at": "2026-12-05T18:06:16Z"
+        },
+        {
+          "name": "Ingest agent output",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-05T18:06:16Z",
+          "completed_at": "2026-12-05T18:06:17Z"
+        },
+        {
+          "name": "Parse agent logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-05T18:06:17Z",
+          "completed_at": "2026-12-05T18:06:17Z"
+        },
+        {
+          "name": "Parse MCP Gateway logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-05T18:06:17Z",
+          "completed_at": "2026-12-05T18:06:17Z"
+        },
+        {
+          "name": "Print firewall logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42,
+          "started_at": "2026-12-05T18:06:17Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Parse token usage for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Print AWF reflect summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 44,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Generate observability summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Write agent output placeholder if missing",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:18Z"
+        },
+        {
+          "name": "Upload agent output fallback artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 48,
+          "started_at": "2026-12-05T18:06:18Z",
+          "completed_at": "2026-12-05T18:06:19Z"
+        },
+        {
+          "name": "Upload agent artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 49,
+          "started_at": "2026-12-05T18:06:19Z",
+          "completed_at": "2026-12-05T18:06:20Z"
+        },
+        {
+          "name": "Post Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 97,
+          "started_at": "2026-12-05T18:06:20Z",
+          "completed_at": "2026-12-05T18:06:20Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 98,
+          "started_at": "2026-12-05T18:06:20Z",
+          "completed_at": "2026-12-05T18:06:21Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 99,
+          "started_at": "2026-12-05T18:06:21Z",
+          "completed_at": "2026-12-05T18:06:21Z"
+        }
+      ]
+    },
+    {
+      "name": "detection",
+      "status": "in_progress",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-05T18:06:26Z",
+          "completed_at": "2026-12-05T18:06:28Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-05T18:06:28Z",
+          "completed_at": "2026-12-05T18:06:35Z"
+        },
+        {
+          "name": "Download activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-05T18:06:35Z",
+          "completed_at": "2026-12-05T18:06:37Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-05T18:06:37Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Clear agent token usage",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Checkout repository for patch context",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Initialize detection execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Clear inherited Copilot session state",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Clean stale firewall files from agent artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:38Z"
+        },
+        {
+          "name": "Download container images",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-05T18:06:38Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Check if detection needed",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Clear MCP Config for detection",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Prepare threat detection files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Setup threat detection",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Ensure threat-detection directory and log",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:06:50Z"
+        },
+        {
+          "name": "Install AWF binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-05T18:06:50Z",
+          "completed_at": "2026-12-05T18:07:06Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-05T18:07:06Z",
+          "completed_at": "2026-12-05T18:07:09Z"
+        },
+        {
+          "name": "Install GitHub Copilot CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-05T18:07:09Z",
+          "completed_at": "2026-12-05T18:07:20Z"
+        },
+        {
+          "name": "Install threat-detect binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-05T18:07:20Z",
+          "completed_at": "2026-12-05T18:07:20Z"
+        },
+        {
+          "name": "Execute threat detection with AWF",
+          "status": "in_progress",
+          "number": 21,
+          "started_at": "2026-12-05T18:07:20Z"
+        },
+        {
+          "name": "Copy detection firewall logs",
+          "status": "pending",
+          "number": 22
+        },
+        {
+          "name": "Redact secrets in detection logs",
+          "status": "pending",
+          "number": 23
+        },
+        {
+          "name": "Parse threat detection token usage for step summary",
+          "status": "pending",
+          "number": 24
+        },
+        {
+          "name": "Redact secrets in detection artifacts",
+          "status": "pending",
+          "number": 25
+        },
+        {
+          "name": "Render detection log",
+          "status": "pending",
+          "number": 26
+        },
+        {
+          "name": "Upload threat detection artifact",
+          "status": "pending",
+          "number": 27
+        },
+        {
+          "name": "Conclude threat detection",
+          "status": "pending",
+          "number": 28
+        },
+        {
+          "name": "Upload skipped detection execution evidence",
+          "status": "pending",
+          "number": 29
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "pending",
+          "number": 57
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "pending",
+          "number": 58
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/.downloaded-artifacts/all",
+      "size": 0,
+      "description": ""
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent/harness_retry.json",
+      "size": 1221,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent/model-resolution.json",
+      "size": 203,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent-errors.jsonl",
+      "size": 139,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent-session.jsonl",
+      "size": 244894,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent-stdio.log",
+      "size": 369349,
+      "description": "Agent standard output/error logs"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent_execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent_execution_exit_code.txt",
+      "size": 1,
+      "description": "Text file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/agent_output.json",
+      "size": 1297,
+      "description": "Validated safe outputs"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/prompt-import-tree.json",
+      "size": 16390,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/prompt-literal-values.json",
+      "size": 64349,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/prompt-template.txt",
+      "size": 16131,
+      "description": "Text file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/prompt.txt",
+      "size": 15774,
+      "description": "Input prompt for AI agent"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/system.txt",
+      "size": 14831,
+      "description": "Text file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw-prompts/user.txt",
+      "size": 943,
+      "description": "Text file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/aw_info.json",
+      "size": 1777,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/awf-config.json",
+      "size": 5773,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/github_rate_limits.jsonl",
+      "size": 666,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/jobs.json",
+      "size": 21233,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/configuration.jsonl",
+      "size": 182,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/gateway.md",
+      "size": 2832,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/github.log",
+      "size": 1901,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/mcp-gateway.log",
+      "size": 86677,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/observed-url-domains.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/rpc-messages.jsonl",
+      "size": 148624,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/safeoutputs.log",
+      "size": 2541,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/mcp-logs/tools.json",
+      "size": 7817,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/models.json",
+      "size": 19139,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/otel.jsonl",
+      "size": 3677,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/pre-agent-audit.txt",
+      "size": 80548,
+      "description": "Text file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/runtime/aw_info.json",
+      "size": 2034,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-model-selection.json",
+      "size": 122,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/4fafda8e-2b3f-4e07-8b97-207c853b752e/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/4fafda8e-2b3f-4e07-8b97-207c853b752e/events.jsonl",
+      "size": 56333,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/6d610bc7-6033-4989-97fb-fbdcb9440f77/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/6d610bc7-6033-4989-97fb-fbdcb9440f77/events.jsonl",
+      "size": 56333,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/a2fbea9a-3266-45a6-be7b-d99ab29b61e6/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/a2fbea9a-3266-45a6-be7b-d99ab29b61e6/events.jsonl",
+      "size": 56333,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/e0cdc36f-8252-4a3e-8b2f-83f27a10a562/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/copilot-session-state/e0cdc36f-8252-4a3e-8b2f-83f27a10a562/events.jsonl",
+      "size": 56333,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/agent/logs/process-1796493866898-1827.log",
+      "size": 1454170,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 10675,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 19922,
+      "description": ""
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/policy-manifest.json",
+      "size": 4031,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/audit/squid.conf",
+      "size": 12153,
+      "description": ""
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/awf-reflect.json",
+      "size": 75308,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/access.log",
+      "size": 10813,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 22283,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/api-proxy-logs/otel.jsonl",
+      "size": 14544,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/audit.jsonl",
+      "size": 22121,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/sandbox/firewall/logs/cache.log",
+      "size": 6330,
+      "description": "Log file"
+    },
+    {
+      "path": "/workspaces/agentic-workflows-that-read-the-room/.github/aw/logs/run-47551336289/skill_inventory.json",
+      "size": 205,
+      "description": "JSON data file"
+    }
+  ],
+  "github_rate_limit_usage": {
+    "total_requests_made": 3,
+    "core_consumed": 2,
+    "core_consumed_source": "response_headers_delta",
+    "core_remaining": 4978,
+    "core_limit": 5000,
+    "resources": [
+      {
+        "resource": "core",
+        "requests_made": 3,
+        "quota_consumed": 2,
+        "final_remaining": 4978,
+        "limit": 5000
+      }
+    ]
+  },
+  "firewall_analysis": {
+    "allowed_domains": [
+      "api.github.com:443",
+      "api.githubcopilot.com:443"
+    ],
+    "total_requests": 33,
+    "allowed_requests": 33,
+    "blocked_requests": 0,
+    "requests_by_domain": {
+      "api.github.com:443": {
+        "allowed": 7,
+        "blocked": 0
+      },
+      "api.githubcopilot.com:443": {
+        "allowed": 26,
+        "blocked": 0
+      }
+    }
+  },
+  "policy_analysis": {
+    "policy_summary": "9 rules, SSL Bump disabled, DLP disabled",
+    "rule_hits": [],
+    "total_requests": 0,
+    "allowed_count": 0,
+    "denied_count": 0,
+    "unique_domains": 0
+  }
+}

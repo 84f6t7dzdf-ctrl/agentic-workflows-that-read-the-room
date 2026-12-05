@@ -9,7 +9,7 @@ engine:
 network:
   allowed:
     - defaults
-    - github.blog
+    - github
 tools:
   web-fetch:
   edit:
