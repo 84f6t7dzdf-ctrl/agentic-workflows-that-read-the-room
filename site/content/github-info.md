@@ -25,3 +25,21 @@ GitHub has added a repository code coverage view, now in public preview. Source:
 
 ### Pull request Overview updates for comments and reviews
 The pull request Overview page gets improvements for comments and reviews, in public preview. Source: [GitHub Changelog](https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/)
+
+### Copilot code review adds dependency scans
+Copilot code review now includes dependency scans. Source: [GitHub Changelog](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/)
+
+### GitHub Actions will block `pull_request_target` by default in affected public repos
+Worth checking if your workflows rely on `pull_request_target`. Source: [GitHub Changelog](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/)
+
+### Focused issue timeline is in public preview
+A more focused issue timeline is available in public preview. Source: [GitHub Changelog](https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview/)
+
+### A rebuilt command palette is now generally available
+The rebuilt GitHub command palette is generally available. Source: [GitHub Changelog](https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/)
+
+### Learning resource: How AI code generation works
+A GitHub Blog explainer on how AI code generation works. Source: [GitHub Blog](https://github.blog/ai-and-ml/generative-ai/how-ai-code-generation-works/)
+
+### Awesome Copilot: Daily Issues Report workflow
+A sample agentic workflow that posts a daily summary of open issues and recent activity as a GitHub issue. Source: [Awesome Copilot](https://github.com/github/awesome-copilot/blob/main/workflows/daily-issues-report.md)
