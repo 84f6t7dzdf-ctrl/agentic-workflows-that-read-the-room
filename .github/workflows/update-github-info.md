@@ -13,6 +13,8 @@ network:
   allowed:
     - defaults
     - github
+    - github.blog
+    - awesome-copilot.github.com
 tools:
   web-fetch:
   edit:
@@ -24,7 +26,7 @@ safe-outputs:
 # Update GitHub Info
 
 ## Purpose
-Keep Mona's GitHub Info website current with the latest GitHub news by automatically fetching updates from the GitHub Blog and Changelog.
+Keep Mona's GitHub Info website current with the latest GitHub news and relevant workflows by fetching updates from the GitHub Blog, Changelog, and Awesome Copilot workflows.
 
 ## Task
 You are helping maintain Mona's GitHub Info website by pulling the latest information from GitHub's official sources.
@@ -44,8 +46,12 @@ Fetch the latest GitHub Blog posts to find relevant news:
 Fetch the GitHub Changelog to find product updates:
 - Web fetch: https://github.blog/changelog/
 
-### 4. Update the Website Content
-Based on the blog posts and changelog entries:
+### 4. Fetch Awesome Copilot Workflows
+Fetch Awesome Copilot workflows to find relevant resources:
+- Web fetch: https://awesome-copilot.github.com/workflows/
+
+### 5. Update the Website Content
+Based on the blog posts, changelog entries, and Awesome Copilot workflows:
 - Review what Mona's notes say about priorities
 - Select the most relevant updates
 - Update the file: `site/content/github-info.md`
