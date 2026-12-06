@@ -6,7 +6,6 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-  model: gpt-5-mini
 network:
   allowed:
     - defaults
